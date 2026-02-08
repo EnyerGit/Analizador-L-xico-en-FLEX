@@ -25,14 +25,14 @@ El analizador identifica los siguientes tipos de tokens:
 
 - Flex 2.6+ - Generador de analizadores léxicos
 - GCC - Compilador de C
-- Python 3.x - Lenguaje para la interfaz gráfica
+- Python 3.13 - Lenguaje para la interfaz gráfica
 - Tkinter - Biblioteca de interfaces gráficas
 
 ## Requisitos
 
 Para compilar y ejecutar este proyecto necesitas:
 
-- Python 3.x instalado
+- Python 3.13+ instalado
 - Flex instalado
 - GCC instalado
 - MSYS2 (en Windows)
@@ -221,4 +221,5 @@ Este proyecto es de código abierto con fines educativos
 
 - [Flex Documentation](https://github.com/westes/flex)
 - [Lexical Analysis - Wikipedia](https://en.wikipedia.org/wiki/Lexical_analysis)
+
 - [Python Tkinter Documentation](https://docs.python.org/3/library/tkinter.html)
